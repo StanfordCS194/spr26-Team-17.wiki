@@ -29,6 +29,9 @@ See our pitch deck [here](link-to-deck).
 | <img src="images/akira.jpg" width="70"> | Akira | Communication, Security, Networking, Compilers, Parallel computing | Decisive, Facilitative, Creative | Product design and prototyping | Organization, Programming, Sensitive to lack of communication |
 ---
 
+## Contact us
+[Slack](dummy url)
+
 ## Table of Contents
 
 - [Onboarding](Onboarding)
