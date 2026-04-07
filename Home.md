@@ -2,14 +2,13 @@
 
 ## <Project Name>
 
-![Logo](link-to-your-logo.png)
-
+![Logo](https://m.media-amazon.com/images/I/31QvaqPJjlL._AC_UF894,1000_QL80_.jpg)
+### Theme Music: (Will vote on it at meeting today)
 ---
 
 ## Synopsis
 
-<Project Name> aims to transform how users interact with <your domain, e.g., financial news, data, etc.>.  
-We present information in a visually intuitive way, replacing traditional lists with structured, interactive views.
+<Project Name> increases developer trust in AI coding tools like Cursor and GitHub Copilot by verifying AI-generated code changes. We use third-party software that applies zero-knowledge proofs to confirm that modifications preserve intended behavior and do not introduce unintended errors. This reduces the need for manual code review and allows teams to confidently use AI-assisted development while lowering the risk of bugs and regressions.
 
 Key ideas:
 - Organize content into meaningful clusters
@@ -20,14 +19,15 @@ See our pitch deck [here](link-to-deck).
 
 ---
 
-## Contact Info
+## The Team
 
-- @stanford Email (or your org)
-  - user1
-  - user2
-  - user3
-  - user4
-
+| Photo | Member | Skills | Personal Traits | Desired Growth | Weaknesses |
+|-------|--------|--------|-----------------|----------------|------------|
+| <img src="images/jose.jpg" width="70"> | Kwame Asante | Backend Dev, Prompt Engineering, UI/UX | Spontaneous, Detail-Oriented | Security, Coding Hours | Communicating ideas |
+| <img src="images/amelia.jpg" width="70"> | Victor P| Frontend, Backend, UI, AI, and User Testing
+Hardworking| PL?? | Overly Perfectionist |
+| <img src="images/umut.jpg" width="70"> | Umut | CV/ML, Engineering, Backend | Spontaneous, Hardworking, Curious | PL | Time management |
+| <img src="images/akira.jpg" width="70"> | Akira | Communication, Security, Networking, Compilers, Parallel computing | Decisive, Facilitative, Creative | Product design and prototyping | Organization, Programming, Sensitive to lack of communication |
 ---
 
 ## Table of Contents
