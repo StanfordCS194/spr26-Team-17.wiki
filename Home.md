@@ -30,7 +30,7 @@ See our pitch deck [here](link-to-deck).
 ---
 
 ## Contact us
-[Slack](dummy url)
+[Slack](https://cs194w-group17.slack.com/join/shared_invite/zt-3umcmuekm-cILKF9vl2LGSfgaPKXIqqw)
 
 ## Table of Contents
 
