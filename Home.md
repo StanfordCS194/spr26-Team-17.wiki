@@ -3,7 +3,7 @@
 ## <Project Name>
 
 ![Logo](https://m.media-amazon.com/images/I/31QvaqPJjlL._AC_UF894,1000_QL80_.jpg)
-### Theme Music: (Will vote on it at meeting today)
+### Theme Music: Eye of the Tiger
 ---
 
 ## Synopsis
