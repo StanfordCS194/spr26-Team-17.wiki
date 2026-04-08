@@ -24,7 +24,7 @@ See our pitch deck [here](link-to-deck).
 | Photo | Member | Skills | Personal Traits | Desired Growth | Weaknesses |
 |-------|--------|--------|-----------------|----------------|------------|
 | <img src="images/kwame.png" width="70"> | Kwame | Backend Dev, Prompt Engineering, UI/UX | Spontaneous, Detail-Oriented | Security, Coding Hours | Communicating ideas |
-| <img width="20" height="10" alt="Screenshot 2026-04-07 at 7 54 04 PM" src="https://github.com/user-attachments/assets/21881b01-fabe-4dea-9179-b9edf0023e0f" /> | Victor| Frontend, Backend, UI, AI, and User Testing |Hardworking| PL?? | Overly Perfectionist |
+| <img width="200" height="200" alt="Screenshot 2026-04-07 at 7 54 04 PM" src="https://github.com/user-attachments/assets/21881b01-fabe-4dea-9179-b9edf0023e0f" /> | Victor| Frontend, Backend, UI, AI, and User Testing |Hardworking| PL?? | Overly Perfectionist |
 | <img src="images/umut.png" width="70"> | Umut | CV/ML, Engineering, Backend | Spontaneous, Hardworking, Curious | PL | Time management |
 | <img src="images/akira.png" width="70"> | Akira | Communication, Security, Networking, Compilers, Parallel computing | Decisive, Facilitative, Creative | Product design and prototyping | Organization, Programming, Sensitive to lack of communication |
 ---
