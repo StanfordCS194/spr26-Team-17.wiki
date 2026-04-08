@@ -23,10 +23,10 @@ See our pitch deck [here](link-to-deck).
 
 | Photo | Member | Skills | Personal Traits | Desired Growth | Weaknesses |
 |-------|--------|--------|-----------------|----------------|------------|
-| <img width="300" height="110" alt="Screenshot 2026-04-07 at 8 03 25 PM" src="https://github.com/user-attachments/assets/459b6d31-0978-4247-8ffc-a70e7cd3345f" /> | Kwame | Backend Dev, Prompt Engineering, UI/UX | Spontaneous, Detail-Oriented | Security, Coding Hours | Communicating ideas |
-| <img width="200" height="110" alt="Screenshot 2026-04-07 at 7 54 04 PM" src="https://github.com/user-attachments/assets/21881b01-fabe-4dea-9179-b9edf0023e0f" /> | Victor| Frontend, Backend, UI, AI, and User Testing |Hardworking| PL?? | Overly Perfectionist |
-| <img width="200" height="110" alt="Screenshot 2026-04-07 at 8 08 22 PM" src="https://github.com/user-attachments/assets/26a2d339-acba-486a-ad72-0b4e04d544ed" /> | Umut | CV/ML, Engineering, Backend | Spontaneous, Hardworking, Curious | PL | Time management |
-| <img width="200" height="110" alt="Screenshot 2026-04-07 at 8 05 16 PM" src="https://github.com/user-attachments/assets/8badeeef-90bc-4da1-8214-e389da5ce0c5" /> | Akira | Communication, Security, Networking, Compilers, Parallel computing | Decisive, Facilitative, Creative | Product design and prototyping | Organization, Programming, Sensitive to lack of communication |
+| <img width="300" height="120" alt="Screenshot 2026-04-07 at 8 03 25 PM" src="https://github.com/user-attachments/assets/459b6d31-0978-4247-8ffc-a70e7cd3345f" /> | Kwame | Backend Dev, Prompt Engineering, UI/UX | Spontaneous, Detail-Oriented | Security, Coding Hours | Communicating ideas |
+| <img width="200" height="120" alt="Screenshot 2026-04-07 at 7 54 04 PM" src="https://github.com/user-attachments/assets/21881b01-fabe-4dea-9179-b9edf0023e0f" /> | Victor| Frontend, Backend, UI, AI, and User Testing |Hardworking| PL?? | Overly Perfectionist |
+| <img width="200" height="120" alt="Screenshot 2026-04-07 at 8 08 22 PM" src="https://github.com/user-attachments/assets/26a2d339-acba-486a-ad72-0b4e04d544ed" /> | Umut | CV/ML, Engineering, Backend | Spontaneous, Hardworking, Curious | PL | Time management |
+| <img width="200" height="120" alt="Screenshot 2026-04-07 at 8 05 16 PM" src="https://github.com/user-attachments/assets/8badeeef-90bc-4da1-8214-e389da5ce0c5" /> | Akira | Communication, Security, Networking, Compilers, Parallel computing | Decisive, Facilitative, Creative | Product design and prototyping | Organization, Programming, Sensitive to lack of communication |
 ---
 
 ## Contact us
