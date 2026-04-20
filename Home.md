@@ -15,7 +15,7 @@ Key ideas:
 - Enable easy exploration of related topics
 - Improve user experience through visualization
 
-See our pitch deck [here](link-to-deck).
+See our product requirement document [here](https://docs.google.com/document/d/1Od2O8LQvVNirf6pSDJjKL8izEB8vaEn08Vt5YMupMxc/edit?usp=sharing).
 
 ---
 
