@@ -28,7 +28,7 @@ See our measures of success [here](https://docs.google.com/document/d/1XHruptMnX
 | <img width="200" height="120" alt="Screenshot 2026-04-07 at 7 54 04 PM" src="https://github.com/user-attachments/assets/21881b01-fabe-4dea-9179-b9edf0023e0f" /> | Victor| Frontend, Backend, UI, AI, and User Testing |Hardworking| PL?? | Overly Perfectionist |
 | <img width="200" height="120" alt="Screenshot 2026-04-07 at 8 08 22 PM" src="https://github.com/user-attachments/assets/26a2d339-acba-486a-ad72-0b4e04d544ed" /> | Umut | CV/ML, Engineering, Backend | Spontaneous, Hardworking, Curious | PL | Time management |
 | <img width="200" height="120" alt="Screenshot 2026-04-07 at 8 05 16 PM" src="https://github.com/user-attachments/assets/8badeeef-90bc-4da1-8214-e389da5ce0c5" /> | Akira | Communication, Security, Networking, Compilers, Parallel computing | Decisive, Facilitative, Creative | Product design and prototyping | Organization, Programming, Sensitive to lack of communication |
-| <img width="200" height="120" alt="" src="" /> | Ein | Full-stack, AI Applications, Web3 | Creative, Analytical | PD | Communication |
+| <img width="200" height="120" alt="placeholder" src="https://via.placeholder.com/200x120" />  | Ein | Full-stack, AI Applications, Web3 | Creative, Analytical | Systems | Communication |
 ---
 
 ## Contact us
