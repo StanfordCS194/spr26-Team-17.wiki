@@ -15,7 +15,8 @@ Key ideas:
 - Enable easy exploration of related topics
 - Improve user experience through visualization
 
-See our product requirement document [here](https://docs.google.com/document/d/1Od2O8LQvVNirf6pSDJjKL8izEB8vaEn08Vt5YMupMxc/edit?usp=sharing).
+See our product requirement document [here](https://docs.google.com/document/d/1Od2O8LQvVNirf6pSDJjKL8izEB8vaEn08Vt5YMupMxc/edit?usp=sharing). \\
+
 See our customer discovery summary document [here](https://docs.google.com/document/d/1B-9em374zgCYNQOaH5ssJP1_9_awYEAXbIu8YHAGZdA/edit?usp=sharing)
 ---
 
