@@ -1,6 +1,6 @@
 # User testing hub (CS194W Wiki)
 
-Use this page to **find** team materials for the “Planning To Learn From User Testing” milestone and related milestones. The repository folder is [`docs/user-testing/` on `main`](https://github.com/StanfordCS194/spr26-Team-17/tree/main/docs/user-testing).
+**You are on the GitHub Wiki** ([`StanfordCS194/spr26-Team-17.wiki`](https://github.com/StanfordCS194/spr26-Team-17/wiki)). This page is only an **index**. The actual Markdown, audio, and transcripts live in the **code repository** under [`docs/user-testing/` on `main`](https://github.com/StanfordCS194/spr26-Team-17/tree/main/docs/user-testing). (Commit pages on `github.com/StanfordCS194/spr26-Team-17` are **repository** history; CI / deployment hooks such as Vercel run on code pushes, not on Wiki-only edits.)
 
 ---
 
@@ -8,7 +8,7 @@ Use this page to **find** team materials for the “Planning To Learn From User 
 
 **What:** Facilitator-ready plan for **external testers** (welcome, setup, feedback mechanism, interventions, ≥1 pre-baked workflow) — the file staff grade against the course outline.
 
-**Where:** **[`user-testing-plan.md` in the repo](https://github.com/StanfordCS194/spr26-Team-17/blob/main/docs/user-testing/user-testing-plan.md)** — team completes it; link this Wiki page from your index when done.
+**Where:** **[`user-testing-plan.md`](https://github.com/StanfordCS194/spr26-Team-17/blob/main/docs/user-testing/user-testing-plan.md)** in the repo. Completing that file and **linking this Wiki page** from your team’s navigation satisfies the usual “indexed test plan” expectation.
 
 **Checklist (typical):** Wiki link · printable/display copy at midpoint · actionable Issues/backlog afterward · confirm Canvas if applicable.
 
@@ -16,14 +16,14 @@ Use this page to **find** team materials for the “Planning To Learn From User 
 
 ## 2. Demo Day 2 feedback (internal session, not the test plan)
 
-**What:** Synthesis of the **Demo Day 2** voice discussion (`New Recording 8`) — themes and **verbatim quoted** transcript with timestamps. Informs product direction and can **feed into** `user-testing-plan.md`; it does **not** replace the assignment test plan.
+**What:** Synthesis of the **Demo Day 2** team session (`New Recording 8`) — themes and **verbatim quoted** transcript with timestamps. Informs product direction and can **feed into** `user-testing-plan.md`; it does **not** replace the assignment test plan.
 
 | Material | Link |
 |----------|------|
-| Themes + quotes | [demo-day-2-feedback.md](https://github.com/StanfordCS194/spr26-Team-17/blob/main/docs/user-testing/demo-day-2-feedback.md) |
-| Draft moderator script from the same recording | [test-plan-midpoint-team17.md](https://github.com/StanfordCS194/spr26-Team-17/blob/main/docs/user-testing/test-plan-midpoint-team17.md) |
-| Recording | [new-recording-8.m4a](https://github.com/StanfordCS194/spr26-Team-17/blob/main/docs/user-testing/new-recording-8.m4a) |
-| Transcript (Whisper, timestamped) | [new-recording-8-transcript-whisper-small.txt](https://github.com/StanfordCS194/spr26-Team-17/blob/main/docs/user-testing/new-recording-8-transcript-whisper-small.txt) |
+| Themes + quotes | [`demo-day-2-feedback.md`](https://github.com/StanfordCS194/spr26-Team-17/blob/main/docs/user-testing/demo-day-2-feedback.md) |
+| Midpoint script — **draft** (input for `user-testing-plan.md`; not the deliverable alone) | [`test-plan-midpoint-team17.md`](https://github.com/StanfordCS194/spr26-Team-17/blob/main/docs/user-testing/test-plan-midpoint-team17.md) |
+| Recording | [`new-recording-8.m4a`](https://github.com/StanfordCS194/spr26-Team-17/blob/main/docs/user-testing/new-recording-8.m4a) |
+| Transcript (Whisper, timestamped) | [`new-recording-8-transcript-whisper-small.txt`](https://github.com/StanfordCS194/spr26-Team-17/blob/main/docs/user-testing/new-recording-8-transcript-whisper-small.txt) |
 
 ---
 
