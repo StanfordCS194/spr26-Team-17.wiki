@@ -65,7 +65,7 @@ See our user test plan [here](https://docs.google.com/document/d/1YnNQoezWQAK5LE
 - Design & Strategy
   - [Logo and Theme](Design-Logo-Theme)
   - [Prototyping & Flow](Design-Prototyping-Flow)
-  - [Midpoint Feedback and Changes](Design-Midpoint-Feedback)
+  - [Midpoint Feedback and Changes](Design-Midpoint-Feedback): https://docs.google.com/document/d/1A6PX58rkhUcmCDB1xQ0enTEVnkp-fPWcueyvibUsiNo/edit?usp=sharing
 
 ---
 
