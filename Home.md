@@ -18,7 +18,7 @@ Key ideas:
 See our product requirement document [here](https://docs.google.com/document/d/1Od2O8LQvVNirf6pSDJjKL8izEB8vaEn08Vt5YMupMxc/edit?usp=sharing). \
 See our customer discovery summary document [here](https://docs.google.com/document/d/1B-9em374zgCYNQOaH5ssJP1_9_awYEAXbIu8YHAGZdA/edit?usp=sharing)\
 See our measures of success [here](https://docs.google.com/document/d/1XHruptMnXVlqXsFy3KyM55cq-uxSZZVgR9PgJwgFuPw/edit?usp=sharing)\
-See our user test plan **(indexed on this Wiki):** [User Testing Plan](User-Testing-Plan) · **legacy Google Doc** [here](https://docs.google.com/document/d/1YnNQoezWQAK5LEry6BxUjgkkGKvInjMVdURmq6lSDBY/edit?usp=sharing)
+**User testing & Demo Day 2 — Wiki hub:** [User testing hub](User-Testing-Plan) (assignment test plan + Demo Day 2 feedback) · legacy Google Doc [here](https://docs.google.com/document/d/1YnNQoezWQAK5LEry6BxUjgkkGKvInjMVdURmq6lSDBY/edit?usp=sharing)
 ---
 
 ## The Team
@@ -65,7 +65,7 @@ See our user test plan **(indexed on this Wiki):** [User Testing Plan](User-Test
 - Design & Strategy
   - [Logo and Theme](Design-Logo-Theme)
   - [Prototyping & Flow](Design-Prototyping-Flow)
-  - [User testing plan — CS194W (repo)](User-Testing-Plan)
+  - [User testing hub — test plan + Demo Day 2](User-Testing-Plan)
   - [Midpoint Feedback and Changes](Design-Midpoint-Feedback): https://docs.google.com/document/d/1A6PX58rkhUcmCDB1xQ0enTEVnkp-fPWcueyvibUsiNo/edit?usp=sharing
 
 ---
