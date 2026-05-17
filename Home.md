@@ -66,6 +66,7 @@ See our user testing plan [here](https://docs.google.com/document/d/1lYkVQKU431v
   - [Logo and Theme](Design-Logo-Theme)
   - [Prototyping & Flow](Design-Prototyping-Flow)
   - [User testing hub — test plan + Demo Day 2](User-Testing-Plan)
+  - [User Feedback Report Demo Day 2]
   - [Midpoint Feedback and Changes](Design-Midpoint-Feedback): https://docs.google.com/document/d/1A6PX58rkhUcmCDB1xQ0enTEVnkp-fPWcueyvibUsiNo/edit?usp=sharing
 
 ---
