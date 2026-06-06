@@ -1,6 +1,6 @@
 # Home
 
-## AUKA
+## AUVA
 
 ![Logo](https://m.media-amazon.com/images/I/31QvaqPJjlL._AC_UF894,1000_QL80_.jpg)
 ### Theme Music: Eye of the Tiger
