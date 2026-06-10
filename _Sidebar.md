@@ -1,3 +1,21 @@
-https://github.com/StanfordCS194/spr26-Team-17/wiki/Hello-World
-https://github.com/StanfordCS194/spr26-Team-17/wiki/Plan-to-lose-weight
-https://github.com/StanfordCS194/spr26-Team-17/wiki/huh%3F
+### AUVA
+- [Home](Home)
+
+**SDK**
+- [Overview](SDK-Overview)
+- [Getting Started](Getting-Started)
+- [Theme](Theme)
+- [Sections](Sections)
+- [Persistence](Persistence)
+- [Chat Panel](Chat-Panel)
+- [Server](Server)
+- [Concepts](Concepts)
+
+**Clones**
+- [YouTube](YouTube-Architecture)
+- [Spotify](Spotify-Architecture)
+
+**Project**
+- [Magic AI Pointer](Magic-AI-Pointer)
+- [User Testing Hub](User-Testing-Plan)
+- [Demo Day 2 Feedback](User-Demo-Day-2-Feedback-Report)
