@@ -9,13 +9,13 @@
 ## Synopsis
 
 AUVA increases developer trust in AI coding tools like Cursor and GitHub Copilot by verifying AI-generated code changes. We use third-party software that applies zero-knowledge proofs to confirm that modifications preserve intended behavior and do not introduce unintended errors. This reduces the need for manual code review and allows teams to confidently use AI-assisted development while lowering the risk of bugs and regressions.
-
+--
 See our product requirement document [here](https://docs.google.com/document/d/1Od2O8LQvVNirf6pSDJjKL8izEB8vaEn08Vt5YMupMxc/edit?usp=sharing). \
 See our customer discovery summary document [here](https://docs.google.com/document/d/1B-9em374zgCYNQOaH5ssJP1_9_awYEAXbIu8YHAGZdA/edit?usp=sharing) \
 See our user testing plan [here](https://docs.google.com/document/d/1lYkVQKU431vGV7J49eJrGGwpdK4oeSq0knMSm2bdTw8/edit?usp=sharing) \
 **User testing & Demo Day 2 — Wiki hub:** [User testing hub](User-Testing-Plan) (assignment test plan + Demo Day 2 feedback) · legacy Google Doc [here](https://docs.google.com/document/d/1YnNQoezWQAK5LEry6BxUjgkkGKvInjMVdURmq6lSDBY/edit?usp=sharing) \
 [Promo video here](https://drive.google.com/file/d/1QfI2PIEpzvILmF-7Dv2NBi4eJfG_aA_8/view?usp=sharing)
----
+
 
 ## The Team
 
